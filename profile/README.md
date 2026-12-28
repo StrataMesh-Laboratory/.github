@@ -11,14 +11,14 @@ Research DLT for **Fog/Edge resource coordination** and **STRATA settlement**.
 |------------|------|
 | [stratamesh-core](https://github.com/StrataMesh-Laboratory/stratamesh-core) | Protocol core — DAG, gossip, tip selection, STRATA, workers |
 | [stratamesh-laboratory](https://github.com/StrataMesh-Laboratory/stratamesh-laboratory) | Lab charter, posture, research focus, ladder |
-| [spencer-morais-node](https://github.com/StrataMesh-Laboratory/spencer-morais-node) | Reference Fog Node `FOG-NODE-PT-SM-001` (Lisboa) |
-| [stratamesh-impact-fund](https://github.com/StrataMesh-Laboratory/stratamesh-impact-fund) | Pooled grants · challenges · Sponsors rails ([node.spencer-morais.pt/fund](https://node.spencer-morais.pt/fund)) |
+| [spencer-morais-node](https://github.com/StrataMesh-Laboratory/spencer-morais-node) | Spencer-Morais Node `FOG-NODE-PT-SM-001` (Lisboa) |
+| [stratamesh-impact-fund](https://github.com/StrataMesh-Laboratory/stratamesh-impact-fund) | Pooled grants · challenges · Sponsors rails ([node.spencer-morais.pt/fund](https://node.spencer-morais.pt/fund/)) |
 
 **Start here:** [CONTRIBUTING.md](https://github.com/StrataMesh-Laboratory/.github/blob/main/CONTRIBUTING.md) · [Impact challenges](https://node.spencer-morais.pt/fund/challenges) · [Security](https://github.com/StrataMesh-Laboratory/stratamesh-core/blob/main/SECURITY.md)
 
 **Archived personal path:** [`amcmorais/stratamesh-core`](https://github.com/amcmorais/stratamesh-core) is outdated — use the org core only.
 
-**Operator entity:** [AMCM ENI](https://github.com/amcmorais/amcm-eni) · **Site:** [node.spencer-morais.pt](https://node.spencer-morais.pt/) · **Status:** [status.spencer-morais.pt](https://status.spencer-morais.pt/)
+**Operator entity:** [AMCM ENI](https://github.com/amcmorais/amcm-eni) · **Site:** [node.spencer-morais.pt](https://node.spencer-morais.pt/) · **Status:** [node.spencer-morais.pt/status](https://node.spencer-morais.pt/status/)
 
 **Forum:** [stratamesh.discourse.group](https://stratamesh.discourse.group) · Contact: `geral@eni.calhegasmorais.pt`
 
@@ -29,7 +29,7 @@ Latest trees are on **[v0.4.2-lab](https://github.com/StrataMesh-Laboratory/stra
 | Node | Substrate | Release | Installer |
 |------|-----------|---------|-----------|
 | **Fog** | macOS | [v0.3.0 kit](https://github.com/StrataMesh-Laboratory/stratamesh-core/releases/tag/v0.3.0) · tree [v0.4.2-lab](https://github.com/StrataMesh-Laboratory/stratamesh-core/tree/v0.4.2-lab/deploy/mac-fog) | Double-click [`FogNodeInstaller.command`](https://github.com/StrataMesh-Laboratory/stratamesh-core/blob/v0.4.2-lab/deploy/mac-fog/FogNodeInstaller.command) or `python3 deploy/mac-fog/fog-bootstrap.py`. Finder apps: [`deploy/mac-fog/apps/`](https://github.com/StrataMesh-Laboratory/stratamesh-core/tree/v0.4.2-lab/deploy/mac-fog/apps). Kit notes: [`deploy/fog-node/README.md`](https://github.com/StrataMesh-Laboratory/stratamesh-core/blob/v0.4.2-lab/deploy/fog-node/README.md). |
-| **Edge** | iOS (iPhone / iPad) | kit **v0.3.1** on tree [v0.4.2-lab](https://github.com/StrataMesh-Laboratory/stratamesh-core/tree/v0.4.2-lab/deploy/ios-edge) | **PWA now:** [node.spencer-morais.pt](https://node.spencer-morais.pt/) → Share → Add to Home Screen. Native: open [`deploy/ios-edge/StrataMeshEdge/`](https://github.com/StrataMesh-Laboratory/stratamesh-core/tree/v0.4.2-lab/deploy/ios-edge/StrataMeshEdge) in Xcode 15+, team-sign, Run on device. Notes: [`deploy/ios-edge/README.md`](https://github.com/StrataMesh-Laboratory/stratamesh-core/blob/v0.4.2-lab/deploy/ios-edge/README.md). |
+| **Edge** | iOS (iPhone / iPad) | kit **v0.3.1** on tree [v0.4.2-lab](https://github.com/StrataMesh-Laboratory/stratamesh-core/tree/v0.4.2-lab/deploy/ios-edge) | **PWA now:** [node.spencer-morais.pt/edge/api/app/](https://node.spencer-morais.pt/edge/api/app/) → Share → Add to Home Screen. Native: open [`deploy/ios-edge/StrataMeshEdge/`](https://github.com/StrataMesh-Laboratory/stratamesh-core/tree/v0.4.2-lab/deploy/ios-edge/StrataMeshEdge) in Xcode 15+, team-sign, Run on device. Notes: [`deploy/ios-edge/README.md`](https://github.com/StrataMesh-Laboratory/stratamesh-core/blob/v0.4.2-lab/deploy/ios-edge/README.md). |
 
 Request a `FOG-NODE-…` or `EDGE-NODE-…` id on [Discourse](https://stratamesh.discourse.group) first (bound to the operator email). Wizard is 2FA. No secrets in git.
 

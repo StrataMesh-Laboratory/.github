@@ -4,8 +4,8 @@ contact_links:
     url: https://github.com/StrataMesh-Laboratory/stratamesh-core/issues
     about: Bugs and features for the protocol codebase
   - name: Live node status
-    url: https://status.calhegasmorais.pt/
-    about: Operational pulse of FOG-NODE-PT-CM-001
+    url: https://node.spencer-morais.pt/status/
+    about: Operational pulse of FOG-NODE-PT-SM-001
   - name: Operator / security
     url: mailto:amcmorais@icloud.com
     about: AMCM ENI contact for coordinated disclosure
