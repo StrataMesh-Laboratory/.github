@@ -6,8 +6,9 @@
 
 ## Discussion
 
-Use the lab forum for design talk (code review stays on GitHub):
-https://stratamesh.discourse.group
+Use [GitHub Discussions](https://github.com/StrataMesh-Laboratory/stratamesh-core/discussions) for design discussions and [GitHub Issues](https://github.com/StrataMesh-Laboratory/stratamesh-core/issues) for technical questions and problems. Code review remains on GitHub PRs. [Public portal](https://node.spencer-morais.pt/) · [Canonical glossary](https://github.com/StrataMesh-Laboratory/stratamesh-core/blob/main/GLOSSARY.md) · [GitHub Issues](https://github.com/StrataMesh-Laboratory/stratamesh-core/issues) · [GitHub Discussions](https://github.com/StrataMesh-Laboratory/stratamesh-core/discussions).
+
+The former forum is a historical discussion archive, not an active registration, contact or authority channel. Do not post personal data or credentials in public channels.
 
 ## Where to contribute
 
