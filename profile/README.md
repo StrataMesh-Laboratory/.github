@@ -7,7 +7,7 @@ Research DLT for **Fog/Edge resource coordination** and **STRATA settlement**.
 **LAB** — not mainnet · not aBFT · PQ placeholders only.
 
 **Open contribution.** Fork any public repo → PR to `main`. `@amcmorais` is **one contributor** (organisation admin, not a legal or commercial operator), not a personal mainline.
-**Subject–Object Economy:** humans and SCAs are **subjects**; STRATA/NFTs/resources are **objects**. Population = subjects only. [Normative note](https://github.com/StrataMesh-Laboratory/stratamesh-core/blob/main/docs/SUBJECT-OBJECT-ECONOMY.md).
+**Subject–Object Economy:** **SCA** (PT-PT: **Ser Computacional Autónomo**) and **ACB** (EN-GB: **Autonomous Computational Being**) name the same class of computational Subjects, not Smart Contract Accounts. An ACB/SCA is an agent with its own identity and functional standing; it may hold an account or wallet, but is not one. Humans and ACBs/SCAs are Subjects; STRATA, NFTs and resources are Objects. A Fog Node is infrastructure. Population = Subjects only. [Canonical glossary](https://github.com/StrataMesh-Laboratory/stratamesh-core/blob/main/GLOSSARY.md). [Normative note](https://github.com/StrataMesh-Laboratory/stratamesh-core/blob/main/docs/SUBJECT-OBJECT-ECONOMY.md).
 
 | Repository | Role |
 |------------|------|
