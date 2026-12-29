@@ -1,10 +1,12 @@
 ## StrataMesh Laboratory
 
+> ISM is the institutional operator designation in latent mode. StrataMesh is a non-commercial laboratory project; this designation does not identify a legal person, trader or fiscal operator. The former operator’s personal payment and contact routes are not represented as ISM’s own solicitation. Existing grants, contractual obligations, registered beneficiaries and automation remain unchanged; any new institutional financial representation requires explicit verification.
+
 Research DLT for **Fog/Edge resource coordination** and **STRATA settlement**.
 
 **LAB** — not mainnet · not aBFT · PQ placeholders only.
 
-**Open contribution.** Fork any public repo → PR to `main`. `@amcmorais` is **one contributor** (org admin / reference-node operator via AMCM ENI), not a personal mainline.
+**Open contribution.** Fork any public repo → PR to `main`. `@amcmorais` is **one contributor** (organisation admin, not a legal or commercial operator), not a personal mainline.
 **Subject–Object Economy:** humans and SCAs are **subjects**; STRATA/NFTs/resources are **objects**. Population = subjects only. [Normative note](https://github.com/StrataMesh-Laboratory/stratamesh-core/blob/main/docs/SUBJECT-OBJECT-ECONOMY.md).
 
 | Repository | Role |
@@ -12,15 +14,15 @@ Research DLT for **Fog/Edge resource coordination** and **STRATA settlement**.
 | [stratamesh-core](https://github.com/StrataMesh-Laboratory/stratamesh-core) | Protocol core — DAG, gossip, tip selection, STRATA, workers |
 | [stratamesh-laboratory](https://github.com/StrataMesh-Laboratory/stratamesh-laboratory) | Lab charter, posture, research focus, ladder |
 | [spencer-morais-node](https://github.com/StrataMesh-Laboratory/spencer-morais-node) | Spencer-Morais Node `FOG-NODE-PT-SM-001` (Lisboa) |
-| [stratamesh-impact-fund](https://github.com/StrataMesh-Laboratory/stratamesh-impact-fund) | Pooled grants · challenges · Sponsors rails ([node.spencer-morais.pt/fund](https://node.spencer-morais.pt/fund/)) |
+| [stratamesh-impact-fund](https://github.com/StrataMesh-Laboratory/stratamesh-impact-fund) | Contribution evidence · research challenges · funding subject to separately verified arrangements ([node.spencer-morais.pt/fund](https://node.spencer-morais.pt/fund/)) |
 
 **Start here:** [CONTRIBUTING.md](https://github.com/StrataMesh-Laboratory/.github/blob/main/CONTRIBUTING.md) · [Impact challenges](https://node.spencer-morais.pt/fund/challenges) · [Security](https://github.com/StrataMesh-Laboratory/stratamesh-core/blob/main/SECURITY.md)
 
 **Archived personal path:** [`amcmorais/stratamesh-core`](https://github.com/amcmorais/stratamesh-core) is outdated — use the org core only.
 
-**Operator entity:** [AMCM ENI](https://github.com/amcmorais/amcm-eni) · **Site:** [node.spencer-morais.pt](https://node.spencer-morais.pt/) · **Status:** [node.spencer-morais.pt/status](https://node.spencer-morais.pt/status/)
+**Institutional operator:** ISM (institutional operator, latent; non-commercial project) · **Site:** [node.spencer-morais.pt](https://node.spencer-morais.pt/) · **Status:** [node.spencer-morais.pt/status](https://node.spencer-morais.pt/status/)
 
-**Forum:** [stratamesh.discourse.group](https://stratamesh.discourse.group) · Contact: `geral@eni.calhegasmorais.pt`
+**Forum:** [stratamesh.discourse.group](https://stratamesh.discourse.group) · Contact: Casa Spencer-Morais: [+351 308 800 218](tel:+351308800218)
 
 ### Install a node (lab)
 

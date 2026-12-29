@@ -7,5 +7,5 @@ contact_links:
     url: https://node.spencer-morais.pt/status/
     about: Operational pulse of FOG-NODE-PT-SM-001
   - name: Operator / security
-    url: mailto:amcmorais@icloud.com
-    about: AMCM ENI contact for coordinated disclosure
+    url: https://github.com/StrataMesh-Laboratory/stratamesh-core/security
+    about: Request private disclosure through GitHub where available; Casa telephone +351 308 800 218.
