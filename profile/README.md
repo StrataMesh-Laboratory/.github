@@ -13,7 +13,7 @@ Research DLT for **Fog/Edge resource coordination** and **STRATA settlement**.
 |------------|------|
 | [stratamesh-core](https://github.com/StrataMesh-Laboratory/stratamesh-core) | Protocol core — DAG, gossip, tip selection, STRATA, workers |
 | [stratamesh-laboratory](https://github.com/StrataMesh-Laboratory/stratamesh-laboratory) | Lab charter, posture, research focus, ladder |
-| [spencer-morais-node](https://github.com/StrataMesh-Laboratory/spencer-morais-node) | Spencer-Morais Node `FOG-NODE-PT-SM-001` (Lisboa) |
+| [spencer-morais-node](https://github.com/StrataMesh-Laboratory/spencer-morais-node) | Spencer-Morais Node `FOG-NODE-PT-CM-001` (Lisboa) |
 | [stratamesh-impact-fund](https://github.com/StrataMesh-Laboratory/stratamesh-impact-fund) | Contribution evidence · research challenges · funding subject to separately verified arrangements ([node.spencer-morais.pt/fund](https://node.spencer-morais.pt/fund/)) |
 
 **Start here:** [CONTRIBUTING.md](https://github.com/StrataMesh-Laboratory/.github/blob/main/CONTRIBUTING.md) · [Impact challenges](https://node.spencer-morais.pt/fund/challenges) · [Security](https://github.com/StrataMesh-Laboratory/stratamesh-core/blob/main/SECURITY.md)
@@ -41,7 +41,7 @@ Request a `FOG-NODE-…` or `EDGE-NODE-…` id on [Discourse](https://stratamesh
 
 ```
 TRD StrataMesh
-  └ Fog Node (FOG-NODE-PT-SM-001)
+  └ Fog Node (FOG-NODE-PT-CM-001)
       └ SO Metaverso → Domínio Virtual → Mundo Aberto → Bancada CGU → Utilizador | SCA
 ```
 
